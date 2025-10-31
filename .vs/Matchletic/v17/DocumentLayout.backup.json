@@ -3,16 +3,40 @@
   "WorkspaceRootPath": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|d:\\ismail\\etf\\drugagodina\\cetvrtisemestar\\objektnoorijetisanaanalizaidizajn\\matchletic\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|solutionrelative:readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|d:\\ismail\\etf\\drugagodina\\cetvrtisemestar\\objektnoorijetisanaanalizaidizajn\\matchletic\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|solutionrelative:scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|d:\\ismail\\etf\\drugagodina\\cetvrtisemestar\\objektnoorijetisanaanalizaidizajn\\matchletic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|d:\\ismail\\etf\\drugagodina\\cetvrtisemestar\\objektnoorijetisanaanalizaidizajn\\matchletic\\matchletic.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|solutionrelative:matchletic.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|d:\\ismail\\etf\\drugagodina\\cetvrtisemestar\\objektnoorijetisanaanalizaidizajn\\matchletic\\views\\recenzija\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|solutionrelative:views\\recenzija\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|d:\\ismail\\etf\\drugagodina\\cetvrtisemestar\\objektnoorijetisanaanalizaidizajn\\matchletic\\views\\mec\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|solutionrelative:views\\mec\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|d:\\ismail\\etf\\drugagodina\\cetvrtisemestar\\objektnoorijetisanaanalizaidizajn\\matchletic\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|d:\\ismail\\etf\\drugagodina\\cetvrtisemestar\\objektnoorijetisanaanalizaidizajn\\matchletic\\models\\mec.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|solutionrelative:models\\mec.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|d:\\ismail\\etf\\drugagodina\\cetvrtisemestar\\objektnoorijetisanaanalizaidizajn\\matchletic\\controllers\\meccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|solutionrelative:controllers\\meccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|d:\\ismail\\etf\\drugagodina\\cetvrtisemestar\\objektnoorijetisanaanalizaidizajn\\matchletic\\views\\mec\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|solutionrelative:views\\mec\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|d:\\ismail\\etf\\drugagodina\\cetvrtisemestar\\objektnoorijetisanaanalizaidizajn\\matchletic\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -67,10 +91,6 @@
       "RelativeMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|solutionrelative:areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|d:\\ismail\\etf\\drugagodina\\cetvrtisemestar\\objektnoorijetisanaanalizaidizajn\\matchletic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|d:\\ismail\\etf\\drugagodina\\cetvrtisemestar\\objektnoorijetisanaanalizaidizajn\\matchletic\\services\\identityeventhandlers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|solutionrelative:services\\identityeventhandlers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -95,20 +115,12 @@
       "RelativeMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|solutionrelative:services\\usersyncservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|d:\\ismail\\etf\\drugagodina\\cetvrtisemestar\\objektnoorijetisanaanalizaidizajn\\matchletic\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|d:\\ismail\\etf\\drugagodina\\cetvrtisemestar\\objektnoorijetisanaanalizaidizajn\\matchletic\\views\\shared\\_completemecmodal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|solutionrelative:views\\shared\\_completemecmodal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|d:\\ismail\\etf\\drugagodina\\cetvrtisemestar\\objektnoorijetisanaanalizaidizajn\\matchletic\\controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|solutionrelative:controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|d:\\ismail\\etf\\drugagodina\\cetvrtisemestar\\objektnoorijetisanaanalizaidizajn\\matchletic\\models\\mec.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|solutionrelative:models\\mec.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{479EEE6B-E340-4310-B91A-267F118C4CF3}|Matchletic.csproj|d:\\ismail\\etf\\drugagodina\\cetvrtisemestar\\objektnoorijetisanaanalizaidizajn\\matchletic\\models\\meckorisnik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -155,6 +167,44 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "README.md",
+              "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-06-19T15:23:15.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "ScaffoldingReadMe.txt",
+              "ToolTip": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-06-19T15:23:11.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Matchletic",
+              "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Matchletic.csproj",
+              "RelativeDocumentMoniker": "Matchletic.csproj",
+              "ToolTip": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Matchletic.csproj",
+              "RelativeToolTip": "Matchletic.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-06-18T22:59:24.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "Create.cshtml",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Views\\Recenzija\\Create.cshtml",
               "RelativeDocumentMoniker": "Views\\Recenzija\\Create.cshtml",
@@ -162,12 +212,11 @@
               "RelativeToolTip": "Views\\Recenzija\\Create.cshtml",
               "ViewState": "AgIAACsAAAAAAAAAAAAgwDkAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-06-18T21:20:51.298Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-06-18T21:20:51.298Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 15,
               "Title": "Uloga.cs",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Models\\Uloga.cs",
               "RelativeDocumentMoniker": "Models\\Uloga.cs",
@@ -179,7 +228,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 17,
               "Title": "Create.cshtml",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Views\\Administrator\\Create.cshtml",
               "RelativeDocumentMoniker": "Views\\Administrator\\Create.cshtml",
@@ -191,7 +240,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 18,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Views\\Administrator\\Delete.cshtml",
               "RelativeDocumentMoniker": "Views\\Administrator\\Delete.cshtml",
@@ -203,7 +252,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 19,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Views\\Administrator\\Edit.cshtml",
               "RelativeDocumentMoniker": "Views\\Administrator\\Edit.cshtml",
@@ -215,7 +264,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 12,
               "Title": "AdministratorController.cs",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Controllers\\AdministratorController.cs",
               "RelativeDocumentMoniker": "Controllers\\AdministratorController.cs",
@@ -227,7 +276,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 13,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Views\\Administrator\\Index.cshtml",
               "RelativeDocumentMoniker": "Views\\Administrator\\Index.cshtml",
@@ -239,7 +288,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 21,
               "Title": "Register.cshtml.cs",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
               "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
@@ -251,7 +300,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 26,
               "Title": "SessionSyncMiddleware.cs",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Middlewares\\SessionSyncMiddleware.cs",
               "RelativeDocumentMoniker": "Middlewares\\SessionSyncMiddleware.cs",
@@ -263,7 +312,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 27,
               "Title": "UserSyncService.cs",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Services\\UserSyncService.cs",
               "RelativeDocumentMoniker": "Services\\UserSyncService.cs",
@@ -275,7 +324,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 22,
               "Title": "IdentityEventHandlers.cs",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Services\\IdentityEventHandlers.cs",
               "RelativeDocumentMoniker": "Services\\IdentityEventHandlers.cs",
@@ -287,7 +336,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
@@ -295,11 +344,12 @@
               "RelativeToolTip": "Program.cs",
               "ViewState": "AgIAAE8AAAAAAAAAAAAAAFcAAABHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-17T22:20:01.334Z"
+              "WhenOpened": "2025-06-17T22:20:01.334Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 28,
               "Title": "_CompleteMecModal.cshtml",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Views\\Shared\\_CompleteMecModal.cshtml",
               "RelativeDocumentMoniker": "Views\\Shared\\_CompleteMecModal.cshtml",
@@ -311,7 +361,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 29,
               "Title": "AccountsController.cs",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Controllers\\AccountsController.cs",
               "RelativeDocumentMoniker": "Controllers\\AccountsController.cs",
@@ -323,7 +373,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 10,
               "Title": "HomeController.cs",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
@@ -335,7 +385,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 14,
               "Title": "KorisnikController.cs",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Controllers\\KorisnikController.cs",
               "RelativeDocumentMoniker": "Controllers\\KorisnikController.cs",
@@ -347,19 +397,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 5,
               "Title": "ApplicationDbContext.cs",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Data\\ApplicationDbContext.cs",
               "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
               "ToolTip": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Data\\ApplicationDbContext.cs",
               "RelativeToolTip": "Data\\ApplicationDbContext.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAwwBoAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-06-17T20:05:26.78Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 16,
               "Title": "Korisnik.cs",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Models\\Korisnik.cs",
               "RelativeDocumentMoniker": "Models\\Korisnik.cs",
@@ -371,7 +421,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 30,
               "Title": "MecKorisnik.cs",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Models\\MecKorisnik.cs",
               "RelativeDocumentMoniker": "Models\\MecKorisnik.cs",
@@ -383,7 +433,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 31,
               "Title": "StatistikaMeca.cs",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Models\\StatistikaMeca.cs",
               "RelativeDocumentMoniker": "Models\\StatistikaMeca.cs",
@@ -395,7 +445,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 9,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
@@ -403,12 +453,11 @@
               "RelativeToolTip": "Views\\Home\\Index.cshtml",
               "ViewState": "AgIAAE0AAAAAAAAAAAAMwFQAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-06-17T20:04:38.569Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-06-17T20:04:38.569Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 33,
               "Title": "SportSelector.cshtml",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Views\\Korisnik\\SportSelector.cshtml",
               "RelativeDocumentMoniker": "Views\\Korisnik\\SportSelector.cshtml",
@@ -420,7 +469,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 34,
               "Title": "Details.cshtml",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Views\\Korisnik\\Details.cshtml",
               "RelativeDocumentMoniker": "Views\\Korisnik\\Details.cshtml",
@@ -432,7 +481,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 20,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Views\\Korisnik\\Index.cshtml",
               "RelativeDocumentMoniker": "Views\\Korisnik\\Index.cshtml",
@@ -444,7 +493,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 35,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Views\\Korisnik\\Edit.cshtml",
               "RelativeDocumentMoniker": "Views\\Korisnik\\Edit.cshtml",
@@ -456,7 +505,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 37,
               "Title": "_Header.cshtml",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Views\\Shared\\_Header.cshtml",
               "RelativeDocumentMoniker": "Views\\Shared\\_Header.cshtml",
@@ -468,7 +517,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 11,
               "Title": "_Sidebar.cshtml",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Views\\Shared\\_Sidebar.cshtml",
               "RelativeDocumentMoniker": "Views\\Shared\\_Sidebar.cshtml",
@@ -480,7 +529,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 8,
               "Title": "Details.cshtml",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Views\\Mec\\Details.cshtml",
               "RelativeDocumentMoniker": "Views\\Mec\\Details.cshtml",
@@ -488,12 +537,11 @@
               "RelativeToolTip": "Views\\Mec\\Details.cshtml",
               "ViewState": "AgIAACcBAAAAAAAAAAAAACkBAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-06-17T20:03:17.55Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-06-17T20:03:17.55Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 24,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
@@ -505,7 +553,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 32,
               "Title": "StatusMeca.cs",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Models\\StatusMeca.cs",
               "RelativeDocumentMoniker": "Models\\StatusMeca.cs",
@@ -517,32 +565,31 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 6,
               "Title": "Mec.cs",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Models\\Mec.cs",
               "RelativeDocumentMoniker": "Models\\Mec.cs",
               "ToolTip": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Models\\Mec.cs",
               "RelativeToolTip": "Models\\Mec.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAgwB8AAAAhAAAAAAAAAA==",
+              "ViewState": "AgIAACkAAAAAAAAAAIA1wDgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-06-17T19:55:50.183Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 7,
               "Title": "MecController.cs",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Controllers\\MecController.cs",
               "RelativeDocumentMoniker": "Controllers\\MecController.cs",
               "ToolTip": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Controllers\\MecController.cs",
               "RelativeToolTip": "Controllers\\MecController.cs",
-              "ViewState": "AgIAAPQBAAAAAAAAAAArwAICAAANAAAAAAAAAA==",
+              "ViewState": "AgIAANsDAAAAAAAAAAAAANsDAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-17T18:22:52.331Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-06-17T18:22:52.331Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 36,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Views\\Mec\\Edit.cshtml",
               "RelativeDocumentMoniker": "Views\\Mec\\Edit.cshtml",
@@ -554,7 +601,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 25,
               "Title": "_MatchCard.cshtml",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Views\\Shared\\_MatchCard.cshtml",
               "RelativeDocumentMoniker": "Views\\Shared\\_MatchCard.cshtml",
@@ -566,7 +613,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 23,
               "Title": "MojiMecevi.cshtml",
               "DocumentMoniker": "D:\\Ismail\\ETF\\DrugaGodina\\CetvrtiSemestar\\ObjektnoOrijetisanaAnalizaIDizajn\\Matchletic\\Views\\Mec\\MojiMecevi.cshtml",
               "RelativeDocumentMoniker": "Views\\Mec\\MojiMecevi.cshtml",

@@ -16,7 +16,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Matchletic")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4476d4fa5a854ff9ce23bac1f5992bc9810fe1ee")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5186d615c9a7069a90383a7965a67b49c6ba3428")]
 [assembly: System.Reflection.AssemblyProductAttribute("Matchletic")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Matchletic")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
